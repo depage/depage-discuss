@@ -8,12 +8,12 @@
         "discussion"
     ],
     "require": {
-        "depage/db": "dev-master",
-        "depage/entity": "dev-master",
-        "depage/html": "dev-master",
-        "depage/htmlform": "dev-master",
-        "depage/mail": "dev-master",
-        "depage/notifications": "dev-master",
+        "depage/db": "dev-main",
+        "depage/entity": "dev-main",
+        "depage/html": "dev-main",
+        "depage/htmlform": "dev-main",
+        "depage/mail": "dev-main",
+        "depage/notifications": "dev-main",
         "php": " >= 5.3"
     },
     "require-dev": {
