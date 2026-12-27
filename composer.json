@@ -1,20 +1,19 @@
 {
     "name": "depage/discuss",
     "description": "depage-discuss is a simple collection of forum/discussion classes.",
-    "version": "1.5.0",
     "type": "library",
     "keywords": [
         "forum",
         "discussion"
     ],
     "require": {
-        "depage/db": "dev-main",
-        "depage/entity": "dev-main",
-        "depage/html": "dev-main",
-        "depage/htmlform": "dev-main",
-        "depage/mail": "dev-main",
-        "depage/notifications": "dev-main",
-        "php": " >= 5.3"
+        "depage/db": "^2.0",
+        "depage/entity": "^1.0",
+        "depage/html": "^1.0",
+        "depage/htmlform": "^2.0",
+        "depage/mail": "^2.0",
+        "depage/notifications": "^1.0",
+        "php": " >= 8.3"
     },
     "require-dev": {
         "phpunit/phpunit": "*"
